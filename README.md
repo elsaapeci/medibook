@@ -1,55 +1,89 @@
-# MediBook
+# MediBook 
 
-MediBook është platformë web për kërkimin e mjekëve dhe rezervimin online të termineve. Pacientët mund të shohin mjekët dhe oraret e tyre, të dërgojnë kërkesë për termin dhe të kontrollojnë statusin. Mjekët hyjnë në portalin e tyre për të shqyrtuar, konfirmuar ose refuzuar kërkesat.
+**MediBook** është një platformë web për kërkimin e mjekëve dhe rezervimin online të termineve mjekësore. Platforma synon të lehtësojë komunikimin ndërmjet pacientëve dhe mjekëve, duke mundësuar menaxhimin e termineve në mënyrë të thjeshtë dhe efikase.
 
-## Rolet
+## Funksionalitetet kryesore
+
+- Regjistrimi dhe kyçja e pacientëve.
+- Kërkimi dhe shfaqja e profileve të mjekëve.
+- Shikimi i orareve të lira.
+- Rezervimi i termineve online.
+- Kontrollimi dhe anulimi i termineve.
+- Menaxhimi i kërkesave për termine nga mjekët.
+- Konfirmimi dhe refuzimi i kërkesave për termine.
+
+## Rolet e përdoruesve
 
 ### Pacienti
 
 - Regjistrohet dhe kyçet në platformë.
-- Kërkon mjekë dhe shikon profilet e tyre.
-- Zgjedh datën dhe një orar të lirë për termin.
-- Shikon dhe anulon terminet e veta.
+- Kërkon mjekë sipas specializimit.
+- Shikon profilet dhe informacionet e mjekëve.
+- Zgjedh datën dhe orarin e dëshiruar.
+- Rezervon dhe menaxhon terminet e veta.
+- Kontrollon statusin e kërkesave për termine.
 
 ### Mjeku
 
-- Kyçet në portalin personal të mjekut.
-- Shikon kërkesat për termine dhe informacionet e tyre.
+- Kyçet në portalin personal.
+- Shikon kërkesat për termine.
+- Kontrollon informacionet e pacientëve dhe termineve.
 - Konfirmon ose refuzon kërkesat.
 - Menaxhon orarin dhe profilin profesional.
 
-## Mjekët fillestarë
+## Mjekët e përfshirë në platformë
 
-Projekti përmban pesë profile mjekësh:
+Projekti përmban pesë profile fillestare të mjekëve:
 
-1. Arben Krasniqi – Kardiologji
-2. Liridona Berisha – Dermatologji
-3. Besnik Gashi – Neurologji
-4. Vjollca Hoxha – Pediatri
-5. Driton Shala – Ortopedi
+| Emri | Specializimi |
+|---|---|
+| Arben Krasniqi | Kardiologji |
+| Liridona Berisha | Dermatologji |
+| Besnik Gashi | Neurologji |
+| Vjollca Hoxha | Pediatri |
+| Driton Shala | Ortopedi |
 
-## Teknologjitë
+## Teknologjitë e përdorura
 
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** Node.js dhe Express
-- **Databaza:** MongoDB dhe Mongoose
-- **Autentikimi:** JWT
-- **Hashimi i fjalëkalimeve:** bcryptjs
+| Teknologjia | Përdorimi |
+|---|---|
+| HTML | Struktura e faqeve |
+| CSS | Dizajni dhe pamja vizuale |
+| JavaScript | Funksionalitetet interaktive |
+| Node.js | Mjedisi i ekzekutimit |
+| Express.js | Zhvillimi i serverit dhe API-ve |
+| MongoDB | Ruajtja e të dhënave |
+| Mongoose | Komunikimi me databazën |
+| JWT | Autentikimi i përdoruesve |
+| bcryptjs | Hashimi i fjalëkalimeve |
 
-## Çfarë nevojitet
+## Kërkesat për instalim
 
-Para nisjes, instalo:
+Për ta ekzekutuar projektin nevojiten:
 
-- Node.js dhe npm
-- MongoDB Community Server, ose krijo një databazë MongoDB Atlas
-- Git, nëse dëshiron ta shkarkosh projektin nga GitHub
+- Node.js
+- npm
+- MongoDB Community Server ose MongoDB Atlas
+- Git (opsional, për shkarkimin e projektit)
 
-## Instalimi
+## Instalimi i projektit
 
-Hape Git Bash në folderin e projektit dhe kalo te backend-i:
+Fillimisht klono projektin nga GitHub:
 
 ```bash
-cd ~/Desktop/MediBook/backend
+git clone https://github.com/elsaapeci/medibook.git
+```
+
+Hyr në folderin e projektit:
+
+```bash
+cd MediBook
+```
+
+Hyr në folderin e backend-it:
+
+```bash
+cd backend
 ```
 
 Instalo varësitë:
@@ -60,94 +94,85 @@ npm install
 
 ## Konfigurimi i databazës
 
-Sigurohu që MongoDB është duke punuar. Për instalim lokal, krijo skedarin `backend/.env` dhe vendos:
+MediBook përdor MongoDB për ruajtjen dhe menaxhimin e të dhënave.
 
-```env
-MONGO_URI=mongodb://127.0.0.1:27017/medibook
-JWT_SECRET=vendos-nje-vlere-te-gjate-dhe-private
-JWT_EXPIRES_IN=1d
-PORT=5000
-CLIENT_ORIGIN=http://localhost:5000
-```
+Për konfigurimin e databazës, krijo skedarin `.env` brenda folderit `backend` dhe vendos parametrat e nevojshëm për lidhjen me MongoDB dhe funksionimin e serverit.
 
-Nëse `backend/.env` ekziston tashmë, mos e zëvendëso pa ruajtur vlerat e tij. Nëse përdor MongoDB Atlas, vendos adresën e databazës Atlas te `MONGO_URI`.
+**Shënim:** Skedari `.env` përmban informacione private dhe nuk duhet të publikohet në GitHub.
 
-**Mos e ngarko skedarin `.env` në GitHub.** Ai përmban konfigurime private. Projekti e përjashton këtë skedar përmes `.gitignore`.
+## Përgatitja e të dhënave fillestare
 
-## Përgatitja e mjekëve dhe llogarive
-
-Nga folderi `backend`, ekzekuto komandat:
+Për të krijuar profilet dhe llogaritë fillestare të mjekëve, ekzekuto:
 
 ```bash
 npm run seed:doctors
 npm run seed:doctor-accounts
 ```
 
-Komanda e parë përgatit pesë profilet e mjekëve në databazë. E dyta krijon ose kontrollon llogaritë e tyre. Nëse krijohen llogari të reja, kredencialet fillestare shfaqen në terminal; ruaji në vend të sigurt.
+Këto komanda përgatisin të dhënat fillestare të mjekëve në databazë.
 
-## Nisja e MediBook
+## Ekzekutimi i projektit
 
-Nise serverin nga folderi `backend`:
+Për ta nisur platformën, ekzekuto:
 
 ```bash
 npm run dev
 ```
 
-Serveri shërben edhe faqet e frontend-it, prandaj nuk nevojitet terminal i veçantë për frontend-in. Hape këtë adresë në shfletues:
+Pas nisjes së serverit, hape platformën në shfletues përmes adresës së konfiguruar në projekt.
 
-[http://localhost:5000](http://localhost:5000)
-
-Për ta kontrolluar nëse API-ja është aktive, hape:
-
-[http://localhost:5000/api/health](http://localhost:5000/api/health)
-
-Për ta ndalur serverin, kthehu në terminal dhe shtyp `Ctrl+C`.
-
-## Komanda të tjera
-
-Nise serverin pa nodemon:
+Për ta ndalur serverin, shtyp:
 
 ```bash
-npm start
+Ctrl + C
 ```
 
-Përgatit llogaritë e mjekëve duke rivendosur fjalëkalimin, vetëm nëse dëshiron t’i ndryshosh:
+## API-të kryesore
 
-```bash
-npm run seed:doctor-accounts -- --reset-password
-```
-
-## API kryesore
-
-- `POST /api/auth/register` – regjistrimi i pacientit
-- `POST /api/auth/login` – kyçja
-- `GET /api/auth/me` – informacionet e përdoruesit të kyçur
-- `GET /api/doctors` – lista e mjekëve
-- `GET /api/doctors/:id` – profili i një mjeku
-- `GET /api/doctors/:id/availability?date=YYYY-MM-DD` – oraret e lira
-- `POST /api/appointments` – kërkesa për termin
-- `GET /api/appointments/my` – terminet e pacientit të kyçur
-- `PATCH /api/appointments/:id/cancel` – anulimi i terminit
+| Metoda | Endpoint | Përshkrimi |
+|---|---|---|
+| POST | `/api/auth/register` | Regjistrimi i pacientit |
+| POST | `/api/auth/login` | Kyçja në platformë |
+| GET | `/api/auth/me` | Informacionet e përdoruesit |
+| GET | `/api/doctors` | Lista e mjekëve |
+| GET | `/api/doctors/:id` | Profili i mjekut |
+| GET | `/api/doctors/:id/availability` | Orari i lirë |
+| POST | `/api/appointments` | Rezervimi i terminit |
+| GET | `/api/appointments/my` | Terminet e pacientit |
+| PATCH | `/api/appointments/:id/cancel` | Anulimi i terminit |
 
 ## Struktura e projektit
 
 ```text
 MediBook/
+│
 ├── backend/
-│   ├── config/          # Lidhja me MongoDB
-│   ├── controllers/     # Logjika e API-së
-│   ├── middleware/     # Autentikimi dhe kontrolli i roleve
-│   ├── models/          # Modelet e databazës
-│   ├── routes/          # Rrugët e API-së
-│   ├── .env             # Konfigurimi privat, nuk ngarkohet në GitHub
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── .gitignore
 │   ├── package.json
-│   └── server.js        # Nis serverin dhe shërben frontend-in
-└── frontend/
-    ├── css/
-    ├── js/
-    └── index.html
+│   ├── package-lock.json
+│   ├── seedDoctorAccounts.js
+│   ├── seedDoctors.js
+│   └── server.js
+│
+├── frontend/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── app.js
+│   ├── .gitignore
+│   └── index.html
+│
+├── .gitignore
+└── README.md
 ```
 
 ## Qëllimi i projektit
 
-MediBook është projekt edukativ full-stack që demonstron kërkimin e mjekëve, rezervimin e termineve dhe menaxhimin e tyre përmes një aplikacioni web.
+MediBook është një projekt edukativ Full-Stack i zhvilluar për të demonstruar njohuritë në zhvillimin e aplikacioneve web, menaxhimin e databazave dhe krijimin e sistemeve për rezervimin online të termineve mjekësore.
+
+Platforma synon të ofrojë një përvojë të thjeshtë, të organizuar dhe efikase për pacientët dhe mjekët.
