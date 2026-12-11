@@ -1,0 +1,228 @@
+
+<!DOCTYPE html> <!-- Koment: Elementi <!doctype> përcakton strukturën e dokumentit. -->
+<html lang="sq"> <!-- Koment: Elementi <html> përcakton dokumentin HTML. -->
+<head> <!-- Koment: Elementi <head> përcakton strukturën e dokumentit. -->
+    <meta charset="UTF-8"> <!-- Koment: Elementi <meta> përcakton strukturën e dokumentit. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Koment: Elementi <meta> përcakton strukturën e dokumentit. -->
+    <title>MediBook | Rezervime shëndetësore</title> <!-- Koment: Elementi <title> përcakton strukturën e dokumentit. -->
+    <link rel="stylesheet" href="/css/style.css"> <!-- Koment: Elementi <link> përcakton strukturën e dokumentit. -->
+    <script src="/js/app.js" defer></script> <!-- Koment: Elementi <script> përcakton strukturën e dokumentit. -->
+</head> <!-- Koment: Elementi </head> përcakton strukturën e dokumentit. -->
+<body> <!-- Koment: Elementi <body> përmban gjithë faqen. -->
+    <section id="authPage" class="auth-layout"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+        <div class="auth-brand"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+            <div class="brand-logo">✚</div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+            <h1>MediBook</h1> <!-- Koment: Elementi <h1> shfaq titullin kryesor. -->
+            <p>Shëndeti yt, prioriteti ynë.</p> <!-- Koment: Elementi <p> shfaq tekst ndihmës. -->
+            <div class="auth-illustration"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                <div class="medical-icon">⚕</div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                <h2>Kujdes shëndetësor<br>më i lehtë dhe më i shpejtë.</h2> <!-- Koment: Elementi <h2> shfaq titullin e seksionit. -->
+                <p>Menaxho terminet dhe gjej mjekun e duhur në një vend të vetëm.</p> <!-- Koment: Elementi <p> shfaq tekst ndihmës. -->
+            </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+        </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+        <div class="auth-form-area"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+            <div class="auth-card"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                <div class="mobile-brand">✚ MediBook</div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                <div id="loginPanel"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <span class="eyebrow">MIRË SE ERDHE</span> <!-- Koment: Elementi <span> shfaq tekst ose ikonë ndihmëse. -->
+                    <h2>Kyçu në llogarinë tënde</h2> <!-- Koment: Elementi <h2> shfaq titullin e seksionit. -->
+                    <p class="muted">Pacientët dhe mjekët kyçen këtu me email dhe fjalëkalim.</p> <!-- Koment: Elementi <p> shfaq tekst ndihmës. -->
+                    <form id="loginForm"> <!-- Koment: Elementi <form> merr input-et e këtij formulari. -->
+                        <label>Email</label> <!-- Koment: Elementi <label> shpjegon fushën e formularit. -->
+                        <input type="email" name="email" id="loginEmail" placeholder="emri@email.com" required> <!-- Koment: Elementi <input> mbledh të dhënat e përdoruesit. -->
+                        <label>Fjalëkalimi</label> <!-- Koment: Elementi <label> shpjegon fushën e formularit. -->
+                        <input type="password" name="password" id="loginPassword" placeholder="Shkruaj fjalëkalimin" required> <!-- Koment: Elementi <input> mbledh të dhënat e përdoruesit. -->
+                        <button class="primary-btn full-btn" type="submit">Kyçu në llogari →</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+                    </form> <!-- Koment: Elementi </form> përcakton strukturën e dokumentit. -->
+                    <p class="switch-auth">Nuk ke llogari? <!-- Koment: Elementi <p> shfaq tekst ndihmës. -->
+                        <button type="button" class="text-btn" data-auth="register">Regjistrohu</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+                    </p> <!-- Koment: Elementi </p> përcakton strukturën e dokumentit. -->
+                </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                <div id="registerPanel" class="hidden"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <span class="eyebrow">KRIJO LLOGARI</span> <!-- Koment: Elementi <span> shfaq tekst ose ikonë ndihmëse. -->
+                    <h2>Regjistrohu në MediBook</h2> <!-- Koment: Elementi <h2> shfaq titullin e seksionit. -->
+                    <p class="muted">Plotëso të dhënat për të krijuar llogarinë.</p> <!-- Koment: Elementi <p> shfaq tekst ndihmës. -->
+                    <form id="registerForm"> <!-- Koment: Elementi <form> merr input-et e këtij formulari. -->
+                        <label>Emri dhe mbiemri</label> <!-- Koment: Elementi <label> shpjegon fushën e formularit. -->
+                        <input type="text" name="name" id="registerName" placeholder="Emri yt" required> <!-- Koment: Elementi <input> mbledh të dhënat e përdoruesit. -->
+                        <label>Email</label> <!-- Koment: Elementi <label> shpjegon fushën e formularit. -->
+                        <input type="email" name="email" id="registerEmail" placeholder="emri@email.com" required> <!-- Koment: Elementi <input> mbledh të dhënat e përdoruesit. -->
+                        <label>Fjalëkalimi</label> <!-- Koment: Elementi <label> shpjegon fushën e formularit. -->
+                        <input type="password" name="password" id="registerPassword" minlength="8" placeholder="Minimum 8 karaktere" required> <!-- Koment: Elementi <input> mbledh të dhënat e përdoruesit. -->
+                        <button class="primary-btn full-btn" type="submit">Krijo llogarinë →</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+                    </form> <!-- Koment: Elementi </form> përcakton strukturën e dokumentit. -->
+                    <p class="switch-auth">Ke tashmë llogari? <!-- Koment: Elementi <p> shfaq tekst ndihmës. -->
+                        <button type="button" class="text-btn" data-auth="login">Kyçu</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+                    </p> <!-- Koment: Elementi </p> përcakton strukturën e dokumentit. -->
+                </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+            </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+        </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+    </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+    <div id="appPage" class="app-layout hidden"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+        <aside class="sidebar" id="sidebar"> <!-- Koment: Elementi <aside> përmban menynë anësore. -->
+            <div class="sidebar-brand"><span>✚</span> MediBook</div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+            <div class="sidebar-label">MENUJA KRYESORE</div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+            <button class="side-link active" data-page="dashboard"><span>▦</span> Dashboard</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            <button class="side-link" data-page="doctors"><span>⚕</span> Mjekët</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            <button class="side-link" data-page="appointments"><span>▣</span> Terminet e mia</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            <div class="sidebar-label">LLOGARIA</div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+            <button class="side-link" data-page="profile"><span>◉</span> Profili im</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            <div class="sidebar-bottom"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                <div class="sidebar-user"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="avatar" id="userAvatar">U</div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div><strong id="sidebarName">Përdoruesi</strong><small id="sidebarRole">Pacient</small></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                <button class="logout-btn" id="logoutBtn">↪ Dil nga llogaria</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+        </aside> <!-- Koment: Elementi </aside> përcakton strukturën e dokumentit. -->
+        <main class="main-area"> <!-- Koment: Elementi <main> përmban përmbajtjen kryesore. -->
+            <header class="topbar"> <!-- Koment: Elementi <header> përmban titullin e faqes. -->
+                <button id="menuToggle" class="menu-toggle">☰</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+                <div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <span class="topbar-small">PLATFORMA MEDIBOOK</span> <!-- Koment: Elementi <span> shfaq tekst ose ikonë ndihmëse. -->
+                    <strong id="topbarTitle">Dashboard</strong> <!-- Koment: Elementi <strong> përcakton strukturën e dokumentit. -->
+                </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                <div class="topbar-right"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <span class="status-dot"></span> <!-- Koment: Elementi <span> shfaq tekst ose ikonë ndihmëse. -->
+                    <span id="topbarUser">Përdoruesi</span> <!-- Koment: Elementi <span> shfaq tekst ose ikonë ndihmëse. -->
+                </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+            </header> <!-- Koment: Elementi </header> përcakton strukturën e dokumentit. -->
+            <div class="content-area"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                <section id="dashboardView" class="page-view"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="welcome-row"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                            <span class="eyebrow">PANELI KRYESOR</span> <!-- Koment: Elementi <span> shfaq tekst ose ikonë ndihmëse. -->
+                            <h1 id="dashboardGreeting">Përshëndetje!</h1> <!-- Koment: Elementi <h1> shfaq titullin kryesor. -->
+                            <p class="muted">Këtu mund t'i menaxhosh aktivitetet e tua shëndetësore.</p> <!-- Koment: Elementi <p> shfaq tekst ndihmës. -->
+                        </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                        <button class="primary-btn" data-page="doctors">+ Rezervo termin</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+                    </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                    <div class="stats-grid"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <div class="stat-card"><div class="stat-icon blue">▣</div><span>Gjithsej termine</span><strong id="totalAppointments">0</strong><small>Terminet e regjistruara</small></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <div class="stat-card"><div class="stat-icon orange">◷</div><span>Në pritje</span><strong id="pendingAppointments">0</strong><small>Presin konfirmimin</small></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <div class="stat-card"><div class="stat-icon green">✓</div><span>Të konfirmuara</span><strong id="confirmedAppointments">0</strong><small>Termine të konfirmuara</small></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <div class="stat-card"><div class="stat-icon purple">✚</div><span>Të përfunduara</span><strong id="completedAppointments">0</strong><small>Vizita të përfunduara</small></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                    <div class="next-appointment panel"><div class="next-appointment-icon">▣</div><div><span class="eyebrow">VIZITA JOTE E ARDHSHME</span><div id="nextAppointmentSummary"><strong>Nuk ke termin të ardhshëm</strong><small>Gjej një mjek dhe rezervoni vizitën.</small></div></div><button class="text-btn" data-page="appointments">Shiko terminet →</button></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="dashboard-grid"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <div class="panel chart-panel"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                            <div class="panel-heading"><div><h3>Aktiviteti i termineve</h3><p class="muted">Pasqyra e termineve sipas statusit</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                            <div class="chart-area"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                                <div class="chart-legend"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                                    <span><i class="legend-dot blue-bg"></i> Në pritje</span> <!-- Koment: Elementi <span> shfaq tekst ose ikonë ndihmëse. -->
+                                    <span><i class="legend-dot green-bg"></i> Konfirmuar</span> <!-- Koment: Elementi <span> shfaq tekst ose ikonë ndihmëse. -->
+                                    <span><i class="legend-dot red-bg"></i> Anuluar</span> <!-- Koment: Elementi <span> shfaq tekst ose ikonë ndihmëse. -->
+                                </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                                <div class="bar-chart" id="appointmentChart"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                                    <div class="bar-group"><div class="bars"><div class="bar blue-bar" style="height:5%"></div><div class="bar green-bar" style="height:5%"></div><div class="bar red-bar" style="height:5%"></div></div><span>Terminet</span></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                                </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                            </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                        </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                        <div class="panel quick-panel"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                            <h3>Veprime të shpejta</h3> <!-- Koment: Elementi <h3> përcakton strukturën e dokumentit. -->
+                            <p class="muted">Qasje e shpejtë në shërbime.</p> <!-- Koment: Elementi <p> shfaq tekst ndihmës. -->
+                            <button class="quick-action" data-page="doctors"><span>⚕</span><div><strong>Gjej mjekun</strong><small>Shiko mjekët në dispozicion</small></div><b>→</b></button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+                            <button class="quick-action" data-page="appointments"><span>▣</span><div><strong>Terminet e mia</strong><small>Menaxho rezervimet</small></div><b>→</b></button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+                        </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                    </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                    <div class="panel"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <div class="panel-heading"><div><h3>Terminet e fundit</h3><p class="muted">Rezervimet e tua të fundit</p></div><button class="text-btn" data-page="appointments">Shiko të gjitha →</button></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <div id="dashboardAppointmentList" class="appointment-list"><p class="empty-state">Ende nuk ke termine.</p></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+                <section id="doctorsView" class="page-view hidden"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="page-heading"><div><span class="eyebrow">SHËRBIMET TONA</span><h1>Mjekët tanë</h1><p class="muted">Gjej specialistin dhe rezervo termin tënd.</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="search-box"><span>⌕</span><input id="doctorSearch" type="search" placeholder="Kërko sipas emrit ose klinikës..."><select id="doctorSpecializationFilter" aria-label="Filtro sipas specializimit"><option value="">Të gjitha specializimet</option></select><button id="searchDoctorsBtn">Kërko</button></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="results-heading"><span id="doctorResultsCount">Mjekët në dispozicion</span><span class="results-live"><i></i> Rezervime online</span></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div id="doctorsGrid" class="doctors-grid"><p class="empty-state">Duke ngarkuar mjekët...</p></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+                <section id="appointmentsView" class="page-view hidden"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="page-heading"><div><span class="eyebrow">REZERVIMET</span><h1>Terminet e mia</h1><p class="muted">Shiko dhe menaxho të gjitha rezervimet.</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="panel"><div id="appointmentsList" class="appointment-list"><p class="empty-state">Duke ngarkuar...</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+                <section id="bookingView" class="page-view hidden"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="page-heading"><div><span class="eyebrow">REZERVIM I RI</span><h1>Rezervo termin</h1><p class="muted">Zgjedh datën dhe kohën që të përshtatet.</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="panel form-panel booking-panel"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <form id="bookingForm" class="booking-form"> <!-- Koment: Elementi <form> merr input-et e këtij formulari. -->
+                            <div class="booking-field booking-field-full"><label for="bookingDoctor">Mjeku</label><input id="bookingDoctor" readonly placeholder="Mjeku i zgjedhur"></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                            <div class="booking-field"><label for="appointmentDate">Data e terminit</label><input type="date" id="appointmentDate" required></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                            <div class="booking-field"><label for="appointmentTime">Ora e terminit</label><select id="appointmentTime" required disabled><option value="">Zgjedh fillimisht datën</option></select></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                            <div id="bookingScheduleInfo" class="booking-schedule-info booking-field-full" aria-live="polite"></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                            <div class="booking-actions booking-field-full"><button class="primary-btn" type="submit">Konfirmo rezervimin</button><button class="secondary-btn" type="button" data-page="doctors">Kthehu te mjekët</button></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        </form> <!-- Koment: Elementi </form> përcakton strukturën e dokumentit. -->
+                    </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+                <section id="profileView" class="page-view hidden"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="page-heading"><div><span class="eyebrow">LLOGARIA JOTE</span><h1>Profili im</h1><p class="muted">Informacionet e llogarisë tënde.</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="panel profile-panel"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <div class="profile-avatar" id="profileAvatar">U</div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <h2 id="profileName">Përdoruesi</h2> <!-- Koment: Elementi <h2> shfaq titullin e seksionit. -->
+                        <p class="muted" id="profileRole">Pacient</p> <!-- Koment: Elementi <p> shfaq tekst ndihmës. -->
+                        <div class="profile-details"><div><small>Emri</small><strong id="profileNameDetail">-</strong></div><div><small>Email</small><strong id="profileEmail">-</strong></div><div><small>Roli</small><strong id="profileRoleDetail">-</strong></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <form id="patientProfileForm" class="patient-profile-form"><label>Emri<input name="name" id="patientProfileName" required></label><label>Email<input name="email" id="patientProfileEmail" type="email" required></label><button class="primary-btn" type="submit">Ruaj profilin</button></form> <!-- Koment: Elementi <form> merr input-et e këtij formulari. -->
+                    </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+</div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+        </main> <!-- Koment: Elementi </main> përcakton strukturën e dokumentit. -->
+    </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+    <div id="doctorPortal" class="doctor-layout hidden"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+        <aside class="doctor-sidebar" id="doctorSidebar"> <!-- Koment: Elementi <aside> përmban menynë anësore. -->
+            <a class="doctor-brand" href="#doctor-dashboard"><span class="doctor-brand-mark">✚</span><span><strong>MediBook</strong><small>Doctor Portal</small></span></a> <!-- Koment: Elementi <a> krijon lidhjen e navigimit. -->
+            <div class="doctor-nav-label">MENYJA</div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+            <button class="doctor-nav active" data-doctor-page="dashboard"><span>▦</span> Dashboard</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            <button class="doctor-nav" data-doctor-page="appointments"><span>▣</span> Terminet <b id="doctorPendingBadge" class="doctor-nav-badge hidden">0</b></button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            <button class="doctor-nav" data-doctor-page="schedule"><span>◷</span> Orari im</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            <button class="doctor-nav" data-doctor-page="patients"><span>♧</span> Pacientët</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            <button class="doctor-nav" data-doctor-page="profile"><span>◉</span> Profili im</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            <button class="doctor-nav" data-doctor-page="notifications"><span>♧</span> Njoftimet</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            <div class="doctor-sidebar-bottom"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                <div class="doctor-user"><div class="doctor-user-avatar" id="doctorUserAvatar">M</div><div><strong id="doctorUserName">Mjeku</strong><small id="doctorUserSpecialty">Mjek</small></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                <button class="doctor-logout" id="doctorLogoutBtn"><span>↪</span> Dil nga llogaria</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+            </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+        </aside> <!-- Koment: Elementi </aside> përcakton strukturën e dokumentit. -->
+        <main class="doctor-main"> <!-- Koment: Elementi <main> përmban përmbajtjen kryesore. -->
+            <header class="doctor-topbar"> <!-- Koment: Elementi <header> përmban titullin e faqes. -->
+                <button id="doctorMenuToggle" class="doctor-menu-toggle" aria-label="Hap menynë">☰</button> <!-- Koment: Elementi <button> krijon veprimin që mund të zgjedhë përdoruesi. -->
+                <div><small id="doctorTopbarDate">PANELI I MJEKUT</small><strong id="doctorTopbarTitle">Dashboard</strong></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                <div class="doctor-topbar-user"><span class="doctor-online-dot"></span><span id="doctorTopbarName">Mjeku</span></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+            </header> <!-- Koment: Elementi </header> përcakton strukturën e dokumentit. -->
+            <div class="doctor-content"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                <section class="doctor-page" id="doctorDashboardPage"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="doctor-welcome"><div><span class="doctor-kicker">PANELI PERSONAL</span><h1 id="doctorGreeting">Mirë se erdhe!</h1><p>Ja pasqyra e termineve dhe aktivitetit tënd.</p></div><div class="doctor-welcome-art">✚</div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="doctor-stat-grid"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <article class="doctor-stat"><span class="doctor-stat-icon teal">▣</span><small>Gjithsej termine</small><strong id="doctorTotalCount">0</strong><span class="doctor-stat-note">Terminet e mia</span></article> <!-- Koment: Elementi <article> paraqet një kartë të veçantë. -->
+                        <article class="doctor-stat"><span class="doctor-stat-icon amber">◷</span><small>Në pritje</small><strong id="doctorPendingCount">0</strong><span class="doctor-stat-note">Kërkojnë përgjigje</span></article> <!-- Koment: Elementi <article> paraqet një kartë të veçantë. -->
+                        <article class="doctor-stat"><span class="doctor-stat-icon blue">✓</span><small>Të konfirmuara</small><strong id="doctorConfirmedCount">0</strong><span class="doctor-stat-note">Vizita të planifikuara</span></article> <!-- Koment: Elementi <article> paraqet një kartë të veçantë. -->
+                        <article class="doctor-stat"><span class="doctor-stat-icon violet">✚</span><small>Të përfunduara</small><strong id="doctorCompletedCount">0</strong><span class="doctor-stat-note">Vizita të përfunduara</span></article> <!-- Koment: Elementi <article> paraqet një kartë të veçantë. -->
+                        <article class="doctor-stat"><span class="doctor-stat-icon teal">◷</span><small>Termine sot</small><strong id="doctorTodayCount">0</strong><span class="doctor-stat-note">Për ditën e sotme</span></article> <!-- Koment: Elementi <article> paraqet një kartë të veçantë. -->
+                    </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                    <div class="doctor-section-card"><div class="doctor-section-heading"><div><h2>Terminet e fundit</h2><p>Kërkesat dhe vizitat e pacientëve të tu.</p></div><button class="doctor-link-btn" data-doctor-page="appointments">Shiko të gjitha →</button></div><div id="doctorDashboardAppointments" class="doctor-appointment-list"><p class="doctor-empty">Duke ngarkuar terminet...</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+                <section class="doctor-page hidden" id="doctorAppointmentsPage"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="doctor-page-heading"><div><span class="doctor-kicker">MENAXHIMI</span><h1>Terminet</h1><p>Kërkesat që pacientët kanë dërguar për ty.</p></div><div class="doctor-filter-toolbar"><select id="doctorAppointmentFilter" class="doctor-filter"><option value="all">Të gjitha</option><option value="pending">Në pritje</option><option value="confirmed">Të konfirmuara</option><option value="completed">Të përfunduara</option><option value="rejected">Të refuzuara</option><option value="cancelled">Të anuluara</option></select><input id="doctorAppointmentDateFrom" type="date" aria-label="Nga data"><input id="doctorAppointmentDateTo" type="date" aria-label="Deri më"></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="doctor-section-card"><div id="doctorAppointmentsList" class="doctor-appointment-list"><p class="doctor-empty">Duke ngarkuar...</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+                <section class="doctor-page hidden" id="doctorSchedulePage"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="doctor-page-heading"><div><span class="doctor-kicker">DISPONUESHMËRIA</span><h1>Orari im</h1><p>Zgjedh ditët kur je i/e disponueshëm për kërkesa të reja.</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="doctor-section-card doctor-form-card"><form id="doctorScheduleForm"><div class="doctor-section-heading"><div><h2>Ditët e punës</h2><p>Ndryshimet ruhen në profilin tënd profesional.</p></div></div><div class="doctor-days-grid"> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                        <label><input type="checkbox" name="availableDays" value="Monday"><span>E hënë</span></label><label><input type="checkbox" name="availableDays" value="Tuesday"><span>E martë</span></label><label><input type="checkbox" name="availableDays" value="Wednesday"><span>E mërkurë</span></label><label><input type="checkbox" name="availableDays" value="Thursday"><span>E enjte</span></label><label><input type="checkbox" name="availableDays" value="Friday"><span>E premte</span></label><label><input type="checkbox" name="availableDays" value="Saturday"><span>E shtunë</span></label><label><input type="checkbox" name="availableDays" value="Sunday"><span>E diel</span></label> <!-- Koment: Elementi <label> shpjegon fushën e formularit. -->
+                    </div><div class="doctor-hours-grid"><label>Fillimi i ditës<input id="doctorWorkStart" type="time" value="09:00" required></label><label>Fundi i ditës<input id="doctorWorkEnd" type="time" value="17:00" required></label><label>Kohëzgjatja<select id="doctorConsultationDuration"><option value="15">15 minuta</option><option value="30">30 minuta</option><option value="45">45 minuta</option><option value="60">60 minuta</option></select></label></div><button class="doctor-primary-btn" type="submit">Ruaj orarin</button></form></div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+                <section class="doctor-page hidden" id="doctorPatientsPage"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="doctor-page-heading"><div><span class="doctor-kicker">KUJDESI I PACIENTËVE</span><h1>Pacientët</h1><p>Pacientët që kanë rezervuar ose kërkuar termin tek ti.</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="doctor-section-card"><div id="doctorPatientsList" class="doctor-patients-grid"><p class="doctor-empty">Duke ngarkuar pacientët...</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+                <section class="doctor-page hidden" id="doctorProfilePage"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="doctor-page-heading"><div><span class="doctor-kicker">PROFILI PROFESIONAL</span><h1>Profili im</h1><p>Përditëso informacionet që shohin pacientët.</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="doctor-section-card doctor-form-card"><form id="doctorProfileForm" class="doctor-profile-form"><label>Emri i plotë<input name="name" id="doctorProfileName" required></label><label>Specializimi<input name="specialization" id="doctorProfileSpecialization" required></label><label>Klinika<input name="clinic" id="doctorProfileClinic" required></label><label>Përvoja (vite)<input name="experience" id="doctorProfileExperience" type="number" min="0"></label><label>Email kontakti<input id="doctorProfileEmail" type="email" readonly></label><label class="doctor-full-field">Përshkrimi profesional<textarea name="description" id="doctorProfileDescription" rows="4"></textarea></label><button class="doctor-primary-btn" type="submit">Ruaj profilin</button></form></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+                <section class="doctor-page hidden" id="doctorNotificationsPage"> <!-- Koment: Elementi <section> përmbledh një pjesë të ndërfaqes. -->
+                    <div class="doctor-page-heading"><div><span class="doctor-kicker">PËRDITËSIME</span><h1>Njoftimet</h1><p>Lëvizjet e fundit të lidhura me terminet e tua.</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                    <div class="doctor-section-card"><div id="doctorNotificationsList" class="doctor-notifications-list"><p class="doctor-empty">Duke ngarkuar njoftimet...</p></div></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+                </section> <!-- Koment: Elementi </section> përcakton strukturën e dokumentit. -->
+            </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+        </main> <!-- Koment: Elementi </main> përcakton strukturën e dokumentit. -->
+    </div> <!-- Koment: Elementi </div> përcakton strukturën e dokumentit. -->
+    <div id="toast" class="toast"></div> <!-- Koment: Elementi <div> grupon elementet përkatëse. -->
+</body> <!-- Koment: Elementi </body> përcakton strukturën e dokumentit. -->
+</html> <!-- Koment: Elementi </html> përcakton strukturën e dokumentit. -->

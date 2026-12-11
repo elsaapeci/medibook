@@ -1,0 +1,14 @@
+# Varësitë e instaluara në backend
+node_modules/
+
+# Konfigurimet lokale dhe kredencialet
+.env
+.env.*
+!.env.example
+
+# Log-et dhe skedarët e gjeneruar
+*.log
+npm-debug.log*
+coverage/
+dist/
+build/

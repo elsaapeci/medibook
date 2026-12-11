@@ -1,0 +1,35 @@
+# Varësitë e instaluara lokalisht
+node_modules/
+**/node_modules/
+
+# Konfigurimet lokale dhe kredencialet
+.env
+.env.*
+!.env.example
+
+# Log-et dhe rezultatet e gjeneruara
+*.log
+npm-debug.log*
+coverage/
+dist/
+build/
+
+# Skedarë të krijuar nga sistemi operativ
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+coverage/
+npm-debug.log*
+.DS_Store
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+coverage/
+npm-debug.log*
+.DS_Store
